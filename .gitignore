@@ -1,0 +1,17 @@
+# 本地运行产物 / 私有数据（绝不入库）
+node_modules/
+data/
+_probe/
+_backup/
+%SystemDrive%/
+
+# 浏览器配置快照（含本机会话数据）
+_authority-profile/
+_suite-profile/
+_suite-profile.dirty-*/
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
